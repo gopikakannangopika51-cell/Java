@@ -6,7 +6,7 @@ public class Calculator {
         int n=in.nextInt();
         for(int i=1;i<n;i++){
         for(int j=1;j<n;j++){
-             System.out.println(*)
+             System.out.println("*");
             }
             System.out.println();
             
